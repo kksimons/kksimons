@@ -1,8 +1,6 @@
 # Kyle Simons
 
-AI engineer and software developer in Calgary, Alberta. I build software for people who work in the field, from the first measurement on a phone to the last invoice in the office.
-
-At MAG Solar, I built **HeatReach** and **Heatsink** from scratch. One problem I keep coming back to is how to let someone correct a model without making them redo the work. For example, a lighting installer can measure one section of a roofline and use it to calibrate the rest of a photo.
+AI engineer and software developer in Calgary, Alberta. I build software for people that solves real problems.
 
 ## Selected projects
 
