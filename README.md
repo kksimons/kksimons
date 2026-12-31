@@ -15,20 +15,6 @@ At MAG Solar, I built **HeatReach** and **Heatsink** from scratch. One problem I
 | [BeatSpike Audio](https://github.com/kksimons/beatspike-audio) | Follow a synthetic click track through a Swift signal processing pipeline and see how it finds the beat. |
 | [React Practice](https://github.com/kksimons/react-practice) | Debug stale state, race conditions and form handling in a local JSX editor with 25 exercises. |
 
-## From a photo to a job
-
-A simplified view of the design workflow I built for field teams. The production code and customer data stay private.
-
-```mermaid
-flowchart LR
-    A[Site photo] --> B[Estimate rooflines and depth]
-    B --> C[Rep checks measurements]
-    C --> D[Preview and quote]
-    D --> E[Customer signs]
-    E --> F[Create installation job]
-    C -->|Correct one length| B
-```
-
 I work primarily in Python, Rust and TypeScript, with PostgreSQL, React Native and Google Cloud.
 
 [Portfolio](https://kylesimons.ca) · [LinkedIn](https://www.linkedin.com/in/kylejsimons)
